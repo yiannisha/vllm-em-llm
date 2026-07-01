@@ -1,0 +1,3 @@
+[submodule "em-llm-harvey-demo"]
+	path = em-llm-harvey-demo
+	url = git@github.com:empiria-one/em-llm-harvey-demo.git
